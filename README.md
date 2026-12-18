@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/mountain_coding_banner2.gif" width="100%">
+  <img src="assets/mountain_coding_banner.gif" width="100%">
 </p>
 
 <h1 align="center">Hi 👋, I'm Harshit Porwal</h1>
