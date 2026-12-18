@@ -25,7 +25,12 @@
 <img src="https://skillicons.dev/icons?i=c,cpp,html,css,js,react,nodejs,express,mongodb,mysql,git,figma,postman,bootstrap" />
 
 ### Coding Stats:
-<a href="https://leetcode.com/u/d52XINTIYU/"><img src="https://leetcard.jacoocoo.workers.dev/d52XINTIYU?theme=dark" /></a>
+
+<p align="center">
+  <a href="https://leetcode.com/u/d52XINTIYU/">
+    <img src="https://leetcard.jacoblin.cool/d52XINTIYU?theme=dark" alt="LeetCode Stats" />
+  </a>
+</p>
 
 ### GitHub Stats:
 <img height="170" src="https://github-readme-stats.vercel.app/api?username=hars-hit9&show_icons=true&theme=radical" />
